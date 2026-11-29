@@ -1,15 +1,15 @@
 {
-  "competition": "UEFA Champions League",
-  "date": "2026-11-25",
+  "competition": "Primera Division",
+  "date": "2026-11-29",
   "status": "FINISHED",
   "homeTeam": {
-    "name": "Sabah FK",
+    "name": "Deportivo",
     "score": 1,
-    "crest": "https://crests.football-data.org/10233.png"
+    "crest": "https://crests.football-data.org/560.png"
   },
   "awayTeam": {
     "name": "Barça",
-    "score": 4,
+    "score": 5,
     "crest": "https://crests.football-data.org/81.png"
   },
   "winner": "AWAY_TEAM"
