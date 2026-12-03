@@ -1,16 +1,16 @@
 {
   "competition": "Primera Division",
-  "date": "2026-11-29",
+  "date": "2026-12-02",
   "status": "FINISHED",
   "homeTeam": {
-    "name": "Deportivo",
-    "score": 1,
-    "crest": "https://crests.football-data.org/560.png"
-  },
-  "awayTeam": {
     "name": "Barça",
-    "score": 5,
+    "score": 2,
     "crest": "https://crests.football-data.org/81.png"
   },
-  "winner": "AWAY_TEAM"
+  "awayTeam": {
+    "name": "Atleti",
+    "score": 1,
+    "crest": "https://crests.football-data.org/78.png"
+  },
+  "winner": "HOME_TEAM"
 }
