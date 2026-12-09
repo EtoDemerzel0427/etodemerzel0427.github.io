@@ -1,16 +1,16 @@
 {
-  "competition": "Primera Division",
-  "date": "2026-12-05",
+  "competition": "UEFA Champions League",
+  "date": "2026-12-08",
   "status": "FINISHED",
   "homeTeam": {
     "name": "Barça",
-    "score": 4,
+    "score": 2,
     "crest": "https://crests.football-data.org/81.png"
   },
   "awayTeam": {
-    "name": "Celta",
+    "name": "Man City",
     "score": 1,
-    "crest": "https://crests.football-data.org/558.png"
+    "crest": "https://crests.football-data.org/65.png"
   },
   "winner": "HOME_TEAM"
 }
